@@ -5,7 +5,7 @@ App local que, a partir do artigo de Baldini et al. (UniSATC, 2026) sobre o uso 
 2. estima a economia e o resíduo evitado com custos informados pelo usuário;
 3. compara areia nova × mistura 50/50 com os dados publicados (Tabelas 2 a 5) e permite comparar os resultados dos ensaios do usuário com esses dados.
 
-Dupla: Patrícia Bento Antonio e Bruno Baldini · Tópicos Especiais em IA Aplicada e Engenharia Metalúrgica · Mestrado em Engenharia Metalúrgica, turma 06.
+Grupo: Patrícia Bento Antonio, Bruno Baldini e Maurício Manenti · Tópicos Especiais em IA Aplicada e Engenharia Metalúrgica · Mestrado em Engenharia Metalúrgica, turma 06.
 
 ## Requisitos
 

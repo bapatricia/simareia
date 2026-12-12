@@ -2,11 +2,11 @@
 
 - **App**: SimAreia, versão 1.0 (12/12/2026)
 - **Planilha de conferência**: [verificacoes.xlsx](./verificacoes.xlsx) (abas Dosagem, Economia e Tração)
-- **Como foi executado**: Claude rodou o app pelo testador do Streamlit (`streamlit.testing`), com as mesmas entradas que a dupla digita na tela. Também rodou os 23 testes de `tests/test_calculos.py` (`pytest`): todos passaram.
-- **Capturas de tela** (app rodando no Chrome, 12/12/2026): pasta [capturas/](./capturas/) — `01` caso correto, `02` e `02b` entrada inválida, `03` e `03b` limite, `04` economia, `05` tração 24 h, `06` comparação com os ensaios da dupla, `07` tabelas originais do artigo.
-- **Falta a dupla**: repetir cada caso no navegador, conferir o resultado observado, preencher a última coluna e, se quiser, anexar capturas de tela.
+- **Como foi executado**: Claude rodou o app pelo testador do Streamlit (`streamlit.testing`), com as mesmas entradas que o grupo digita na tela. Também rodou os 23 testes de `tests/test_calculos.py` (`pytest`): todos passaram.
+- **Capturas de tela** (app rodando no Chrome, 12/12/2026): pasta [capturas/](./capturas/) — `01` caso correto, `02` e `02b` entrada inválida, `03` e `03b` limite, `04` economia, `05` tração 24 h, `06` comparação com os ensaios do grupo, `07` tabelas originais do artigo.
+- **Falta o grupo**: repetir cada caso no navegador, conferir o resultado observado, preencher a última coluna e, se quiser, anexar capturas de tela.
 
-| # | Situação | Entrada | Ação executada | Resultado esperado | Resultado observado | Conclusão | Conferido pela dupla |
+| # | Situação | Entrada | Ação executada | Resultado esperado | Resultado observado | Conclusão | Conferido pelo grupo |
 |---|---|---|---|---|---|---|---|
 | 1 | Caso correto (dados do artigo) | Aba 1: massa 500 g, areia escura 50 % | Digitar os valores e ler a tabela | Resina 7,50 g; parte I 4,88 g (artigo 4,87); parte II 2,63 g; catalisador 0,11 g. Tolerância ± 0,01 g (Tabela 1, p. 8). Planilha: 7,5 / 4,875 / 2,625 / 0,1125 | Calculado 7,50 / 4,88 / 2,63 / 0,11; publicado 7,50 / 4,87 / 2,63 / 0,11; nota de arredondamento exibida | Passou (diferença máxima de 0,01 g, dentro da tolerância) | ☐ |
 | 1b | Caso correto (complementar) | Aba 3: tração, 24 h | Escolher a propriedade e o tempo | Nova 682,5 N; mistura 544,5 N; Δ −138,0 N; −20,2 % (Tabela 5, p. 14; planilha, aba Tração) | 682,5 N; 544,5 N; −138,0 N; −20,2 %; médias calculadas iguais às publicadas | Passou | ☐ |
